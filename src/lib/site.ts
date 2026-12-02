@@ -4,7 +4,11 @@ export const site = {
   tagline: "Cam Balkon Sistemleri",
   description:
     "Pendik’te cam balkon, alüminyum doğrama, PVC kapı-pencere ve sineklik. Ücretsiz yerinde keşif, yazılı teklif, garantili montaj. Tarz Yapı.",
-  url: "https://tarzcambalkon.com",
+  /**
+   * Canlı alan adı. Vercel'de NEXT_PUBLIC_SITE_URL ile değiştirilebilir.
+   * (Önceki değer olan tarzcambalkon.com çözümlenmiyordu; canonical ve sitemap bozuktu.)
+   */
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.tarzcambalkon.com.tr").replace(/\/$/, ""),
   locale: "tr_TR",
   phone: "0538 237 19 20",
   phoneHref: "tel:+905382371920",

@@ -81,57 +81,94 @@ export type GalleryItem = {
   src: string;
   alt: string;
   title: string;
+  /** Hizmet slug'ı veya "dus-kabini". Referanslar sayfasındaki filtreyi belirler. */
   service: string;
+  /** Kare oranı: land 4:3, port 4:5, square 1:1. Varsayılan land. */
+  ratio?: "land" | "port" | "square";
 };
 
+/**
+ * Gerçek iş fotoğrafları. Yüz, plaka, başka firma adı ve müşteri bilgisi
+ * içeren kareler çıkarıldı veya kırpıldı. Alt metinler hizmet ve bölge odaklıdır.
+ * İlçe adı kesinleşen karelerde alt metne ilçe eklenebilir.
+ */
 export const gallery: GalleryItem[] = [
   {
-    src: "/images/cam-balkon.jpg",
-    alt: "Balkonları olan modern bir apartman cephesi",
-    title: "Apartman balkonu",
+    src: "/images/referanslar/cam-balkon-kose-cam-01.webp",
+    alt: "İstanbul'da köşe balkona siyah profilli cam balkon montajı, iç görünüm",
+    title: "Köşe cam balkon",
     service: "cam-balkon",
+    ratio: "land",
   },
   {
-    src: "/images/aluminyum.jpg",
-    alt: "İnce profilli geniş cam açıklıkları olan konut",
-    title: "Geniş cam açıklığı",
+    src: "/images/referanslar/cam-balkon-tavan-ahsap-06.webp",
+    alt: "Ahşap tavanlı balkonda sürme cam balkon ve mahalle manzarası, İstanbul",
+    title: "Ahşap tavanlı balkon",
+    service: "cam-balkon",
+    ratio: "land",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-kose-bina-05.webp",
+    alt: "Apartman cephesinde iki katlı cam balkon uygulaması, Pendik ve İstanbul Anadolu Yakası",
+    title: "Apartman cephesi",
+    service: "cam-balkon",
+    ratio: "square",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-yan-aci-07.webp",
+    alt: "Yan açıdan cam balkon sistemi ve İstanbul manzarası",
+    title: "Yan açıdan cam balkon",
+    service: "cam-balkon",
+    ratio: "square",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-ahsap-tavan-08.webp",
+    alt: "Cam balkon kanatları ve ahşap tavan detayı, İstanbul",
+    title: "Ahşap tavan detayı",
+    service: "cam-balkon",
+    ratio: "square",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-bahce-cephe-02.webp",
+    alt: "Zemin kat balkonda bahçeye bakan şeffaf cam balkon montajı, İstanbul",
+    title: "Bahçeye bakan balkon",
+    service: "cam-balkon",
+    ratio: "port",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-sokak-cephe-03.webp",
+    alt: "Yüksek katta siyah profilli cam balkon, kat ve rüzgâra göre cam seçimi, İstanbul",
+    title: "Yüksek kat cam balkon",
+    service: "cam-balkon",
+    ratio: "port",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-acilir-panel-04.webp",
+    alt: "Kenar kanadı açılabilen cam balkon sistemi, siyah profil, İstanbul",
+    title: "Açılır kanat detayı",
+    service: "cam-balkon",
+    ratio: "port",
+  },
+  {
+    src: "/images/referanslar/cam-balkon-oturma-alani-09.webp",
+    alt: "Oturma alanı olarak kullanılan camla kapatılmış balkon, İstanbul",
+    title: "Oturma alanı balkon",
+    service: "cam-balkon",
+    ratio: "port",
+  },
+  {
+    src: "/images/referanslar/aluminyum-kapi-buzlu-cam-11.webp",
+    alt: "Antrasit alüminyum doğrama kapı, buzlu cam dolgu, İstanbul Anadolu Yakası",
+    title: "Alüminyum kapı",
     service: "aluminyum-dograma",
+    ratio: "port",
   },
   {
-    src: "/images/pvc.jpg",
-    alt: "Beyaz doğrama ve geniş camlı modern bir ev",
-    title: "Beyaz doğrama",
-    service: "pvc-kapi-pencere",
-  },
-  {
-    src: "/images/sineklik.jpg",
-    alt: "Geniş pencereli modern bir daire",
-    title: "Pencere açıklığı",
-    service: "sineklik",
-  },
-  {
-    src: "/images/hero.jpg",
-    alt: "Geniş sürme camları olan modern bir konut",
-    title: "Sürme cam açıklığı",
-    service: "aluminyum-dograma",
-  },
-  {
-    src: "/images/galeri-5.jpg",
-    alt: "Mutfakta geniş pencereler",
-    title: "Mutfak penceresi",
-    service: "pvc-kapi-pencere",
-  },
-  {
-    src: "/images/galeri-1.jpg",
-    alt: "Oturma odasında yerden tavana camlar",
-    title: "Yerden tavana cam",
-    service: "aluminyum-dograma",
-  },
-  {
-    src: "/images/galeri-6.jpg",
-    alt: "Aydınlık bir oturma odasında pencere",
-    title: "Oda penceresi",
-    service: "pvc-kapi-pencere",
+    src: "/images/referanslar/dus-kabini-siyah-profil-10.webp",
+    alt: "Siyah profilli buzlu camlı köşe duş kabini montajı, İstanbul",
+    title: "Köşe duş kabini",
+    service: "dus-kabini",
+    ratio: "port",
   },
 ];
 

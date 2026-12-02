@@ -4,6 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { services } from "@/lib/services";
 import { whatsappHref } from "@/lib/site";
+import { trackConversion } from "@/lib/tracking";
 
 type Props = {
   defaultService?: string;
@@ -62,6 +63,7 @@ export function ContactForm({ defaultService = "", source }: Props) {
     const url = whatsappHref(lines.join("\n"));
     setError("");
     setReady(url);
+    trackConversion("form");
     window.open(url, "_blank", "noopener,noreferrer");
     form.reset();
   }
@@ -75,6 +77,7 @@ export function ContactForm({ defaultService = "", source }: Props) {
         </p>
         <a
           href={ready}
+          data-no-track
           target="_blank"
           rel="noopener noreferrer"
           className="mt-5 inline-flex min-h-12 items-center bg-gold px-6 text-sm font-semibold text-dark hover:bg-gold-dark"
