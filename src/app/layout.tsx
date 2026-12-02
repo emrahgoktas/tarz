@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import { Footer } from "@/components/Footer";
+import { GoogleAds } from "@/components/GoogleAds";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="tr" className={inter.variable}>
       <body className="min-h-screen bg-white font-sans text-ink antialiased">
+        <GoogleAds />
         <JsonLd data={localBusinessJsonLd()} />
         <a
           href="#icerik"

@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Referanslar",
   description:
-    "Cam balkon, alüminyum doğrama, PVC pencere ve sineklik için baktığımız açıklık tipleri. Tarz Yapı, Pendik.",
+    "Tarz Yapı'nın İstanbul'da yaptığı cam balkon, alüminyum doğrama ve duş kabini işlerinden gerçek iş fotoğrafları. Pendik.",
   path: "/referanslar",
 });
 
@@ -17,9 +17,9 @@ export default function ReferencesPage() {
     <>
       <PageHero
         title="Referanslar"
-        description="Sistem, açıklığın ölçüsüne göre seçilir. Aşağıdaki kareler bu seçimde baktığımız cephe ve pencere tipleridir."
-        image="/images/galeri-1.jpg"
-        alt="Geniş camlı bir yaşam alanı"
+        description="Tarz Yapı ekibinin İstanbul'da yaptığı cam balkon, alüminyum doğrama ve duş kabini işlerinden kareler."
+        image="/images/referanslar/cam-balkon-kose-cam-01.webp"
+        alt="Köşe balkonda cam balkon montajı, Tarz Yapı İstanbul"
         crumbs={[
           { label: "Ana Sayfa", href: "/" },
           { label: "Referanslar" },
