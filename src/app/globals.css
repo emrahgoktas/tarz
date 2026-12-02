@@ -20,6 +20,13 @@ body {
   color: var(--color-ink);
 }
 
+/* Mobil sabit çağrı çubuğu için içeriğin altında boşluk (lg altı) */
+@media (max-width: 1023.98px) {
+  body {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+}
+
 ::selection {
   background: #c5a35a;
   color: #1f1f1f;
