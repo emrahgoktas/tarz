@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { GoogleAds } from "@/components/GoogleAds";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
+import { MobileCallBar } from "@/components/MobileCallBar";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { localBusinessJsonLd } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -38,6 +39,7 @@ export const viewport: Viewport = {
   themeColor: "#1F1F1F",
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -56,6 +58,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="icerik">{children}</main>
         <Footer />
         <WhatsAppButton />
+        <MobileCallBar />
       </body>
     </html>
   );
